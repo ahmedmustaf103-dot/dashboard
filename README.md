@@ -32,6 +32,15 @@ npm run preview   # optional: serve dist/
    Optional: `./scripts/publish-github.sh my-repo-name`  
    Creates a **public** repo, sets `origin`, and pushes `main`.
 
+**Manual push** (if you already created an empty repo named `pulse-dashboard` under your account):
+
+```bash
+git remote add origin https://github.com/ahmedmustaf103-dot/pulse-dashboard.git
+git push -u origin main
+```
+
+Replace `pulse-dashboard` if you used another repository name. Profile: [github.com/ahmedmustaf103-dot](https://github.com/ahmedmustaf103-dot).
+
 ## License
 
 Private / portfolio use unless you add a license file.
