@@ -24,6 +24,14 @@ npm run preview   # optional: serve dist/
 - Chart.js + react-chartjs-2
 - Custom CSS (design tokens in `src/styles/tokens.css`)
 
+## Publish to GitHub
+
+1. Install [GitHub CLI](https://cli.github.com) (`brew install gh` on macOS).
+2. Log in once: `gh auth login`
+3. From the repo root: `./scripts/publish-github.sh`  
+   Optional: `./scripts/publish-github.sh my-repo-name`  
+   Creates a **public** repo, sets `origin`, and pushes `main`.
+
 ## License
 
 Private / portfolio use unless you add a license file.
