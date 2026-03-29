@@ -1,0 +1,36 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "payee": "Whole Foods Market",
+      "category": "Groceries",
+      "amount": "-$84.12",
+      "positive": false,
+      "time": "Today · 2:14 PM"
+    },
+    {
+      "id": "2",
+      "payee": "Employer — payroll",
+      "category": "Income",
+      "amount": "+$3,450.00",
+      "positive": true,
+      "time": "Mar 26"
+    },
+    {
+      "id": "3",
+      "payee": "City Utilities",
+      "category": "Utilities",
+      "amount": "-$112.08",
+      "positive": false,
+      "time": "Mar 24"
+    },
+    {
+      "id": "4",
+      "payee": "Metro Transit",
+      "category": "Transport",
+      "amount": "-$2.75",
+      "positive": false,
+      "time": "Mar 23"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cards": [
+    {
+      "id": "total-users",
+      "label": "Total Users",
+      "value": "48,291",
+      "changeLabel": "+12.4% vs last month",
+      "trend": "up",
+      "variant": "violet"
+    },
+    {
+      "id": "active-users",
+      "label": "Active Users",
+      "value": "19,044",
+      "changeLabel": "+3.1% vs last month",
+      "trend": "up",
+      "variant": "cyan"
+    },
+    {
+      "id": "revenue",
+      "label": "Revenue",
+      "value": "$284,900",
+      "changeLabel": "−2.0% vs last month",
+      "trend": "down",
+      "variant": "emerald"
+    },
+    {
+      "id": "new-signups",
+      "label": "New Signups",
+      "value": "1,847",
+      "changeLabel": "+8.7% vs last week",
+      "trend": "up",
+      "variant": "amber"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "accounts": [
+    {
+      "title": "Checking · Primary",
+      "balance": "$4,128.40",
+      "description": "Day-to-day spending, bill pay, and debit.",
+      "tags": ["Chase", "FDIC"],
+      "href": "#accounts"
+    },
+    {
+      "title": "High-yield savings",
+      "balance": "$18,902.00",
+      "description": "Emergency fund target: 6 months expenses.",
+      "tags": ["4.35% APY", "Auto-transfer Fri"],
+      "href": "#accounts"
+    },
+    {
+      "title": "Brokerage · Index funds",
+      "balance": "$105,389.60",
+      "description": "Long-term; rebalance quarterly.",
+      "tags": ["VTI / VXUS", "Tax-advantaged"],
+      "href": "#accounts"
+    }
+  ]
+}

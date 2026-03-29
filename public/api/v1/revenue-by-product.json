@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "name": "Cloud Core", "revenue": 128400 },
+    { "name": "Analytics Pro", "revenue": 84200 },
+    { "name": "Team Suite", "revenue": 95600 },
+    { "name": "API Add-on", "revenue": 31200 },
+    { "name": "Support Plus", "revenue": 47800 },
+    { "name": "Legacy Migrate", "revenue": 22100 }
+  ]
+}

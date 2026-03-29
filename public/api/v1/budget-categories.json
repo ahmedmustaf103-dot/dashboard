@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "name": "Housing & utilities", "pctUsed": 72 },
+    { "name": "Groceries", "pctUsed": 81 },
+    { "name": "Transport", "pctUsed": 54 },
+    { "name": "Dining out", "pctUsed": 96 },
+    { "name": "Savings & investments", "pctUsed": 100 }
+  ]
+}
